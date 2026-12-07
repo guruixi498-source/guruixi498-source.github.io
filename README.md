@@ -1,14 +1,17 @@
-# Ruixi · 产品与技术产品作品集
+# Ruixi · 用户需求、AI 产品与数据驱动开发
 
 [GitHub 主页](https://github.com/guruixi498-source) · [实习记录工具](https://github.com/guruixi498-source/internship-journal-site) · [Z-Clear](https://github.com/guruixi498-source/Z-Clear)
+
+理解用户需求，用代码与 AI 构建产品，通过数据分析与反馈持续改进。作品覆盖手写 Java 项目、AI 应用和快速原型，分别标明开发方式与团队背景。
 
 ## 作品导航 / Selected work
 
 1. **[ATOX Campus](https://github.com/lip73437-eng/Hackathon-APU)** — 本次 ATOX × TAMAPUSC 黑客松参赛作品，校园同行匹配与社区原型；[在线演示](https://atox-hackathon-app.vercel.app/)。代码托管于 `lip73437-eng` 的项目仓库。
-2. **[Internship Journal](https://github.com/guruixi498-source/internship-journal-site)** — 记录、复盘、计划、同步与导出的个人成长工具。
-3. **[Z-Clear](https://github.com/guruixi498-source/Z-Clear)** — UMHackathon 2026 贸易单据提取与检索辅助原型。
-4. **[初到大马](https://github.com/guruixi498-source/first-stop-malaysia)** — 参加线下旅游 AI 讨论会时，通过 vibe coding 在十分钟内完成初版产品原型；后续持续扩展旅行工具。
-5. **下方个人背景与学习记录** — 保留原有教育、实习及课程项目介绍。未附代码或评估资料的项目与量化指标作为个人背景陈述，不代表本次整理已完成独立验证。
+2. **[Java 医院管理系统](https://github.com/guruixi498-source/guruixi498-source/blob/main/projects/java-hospital.md)** — 手写 Java 的 OODJ 小组作业，非 vibe coding；展示面向对象、Swing、业务逻辑与文件存储能力。源码保持小组私有。
+3. **[Internship Journal](https://github.com/guruixi498-source/internship-journal-site)** — 记录、复盘、计划、同步与导出的个人成长工具。
+4. **[Z-Clear](https://github.com/guruixi498-source/Z-Clear)** — UMHackathon 2026 贸易单据提取与检索辅助原型。
+5. **[初到大马](https://github.com/guruixi498-source/first-stop-malaysia)** — 参加线下旅游 AI 讨论会时，通过 vibe coding 在十分钟内完成初版产品原型；后续持续扩展旅行工具。
+6. **下方个人背景与学习记录** — 保留原有教育、实习及课程项目介绍。未附代码或评估资料的项目与量化指标作为个人背景陈述，不代表本次整理已完成独立验证。
 
 本仓库目前以个人介绍文档为主。实际可运行作品请从上述项目进入。
 
