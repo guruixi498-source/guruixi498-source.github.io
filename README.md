@@ -4,9 +4,11 @@
 
 ## 作品导航 / Selected work
 
-1. **[Internship Journal](https://github.com/guruixi498-source/internship-journal-site)** — 从记录、复盘、计划到导出的个人成长工具；适合先了解完整用户流程与产品落地。
-2. **[Z-Clear](https://github.com/guruixi498-source/Z-Clear)** — 贸易单据提取与检索辅助原型；展示结构化数据、工作流和 AI 能力边界。
-3. **下方个人背景与学习记录** — 保留原有教育、实习及课程项目介绍。未附代码或评估资料的项目与量化指标作为个人背景陈述，不代表本次整理已完成独立验证。
+1. **[ATOX Campus](https://github.com/lip73437-eng/Hackathon-APU)** — 本次 ATOX × TAMAPUSC 黑客松参赛作品，校园同行匹配与社区原型；[在线演示](https://atox-hackathon-app.vercel.app/)。代码托管于 `lip73437-eng` 的项目仓库。
+2. **[Internship Journal](https://github.com/guruixi498-source/internship-journal-site)** — 记录、复盘、计划、同步与导出的个人成长工具。
+3. **[Z-Clear](https://github.com/guruixi498-source/Z-Clear)** — UMHackathon 2026 贸易单据提取与检索辅助原型。
+4. **[初到大马](https://github.com/guruixi498-source/first-stop-malaysia)** — 参加线下旅游 AI 讨论会时，通过 vibe coding 在十分钟内完成初版产品原型；后续持续扩展旅行工具。
+5. **下方个人背景与学习记录** — 保留原有教育、实习及课程项目介绍。未附代码或评估资料的项目与量化指标作为个人背景陈述，不代表本次整理已完成独立验证。
 
 本仓库目前以个人介绍文档为主。实际可运行作品请从上述项目进入。
 
